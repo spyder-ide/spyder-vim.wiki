@@ -17,7 +17,7 @@ Current list of requested vim commands are :
 - :r [!]    ?
 - yy/Y    Yank [count] lines [into register x]
 - p    Put the text [from register x] after the cursor [count] times
-- m
+- m{a-zA-Z}    Set mark {a-zA-Z} at cursor position (does not move the cursor, this is not a motion command).
 - "
 - Shift+V
 - Ctrl+V
