@@ -4,9 +4,7 @@ Current list of requested vim commands are :
 
 - %
 
-- { [count]  
-  
-paragraphs backward
+- { ____[count] paragraphs backward
 
 - }    [count] paragraphs forward
 
