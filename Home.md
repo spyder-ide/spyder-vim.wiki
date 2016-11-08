@@ -4,8 +4,9 @@ Current list of requested vim commands are :
 
 - %
 
-- { ____[count] paragraphs backward
-
+- {  
+[count] paragraphs backward
+---
 - }    [count] paragraphs forward
 
 - gg    Goto line [count], default first line, on the first non-blank character.
