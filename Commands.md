@@ -1,5 +1,3 @@
-Welcome to the spyder-vim wiki!
-
 # Implemented commands
 
 ## Cursor movement
