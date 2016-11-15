@@ -1,5 +1,9 @@
 # Implemented commands
 
+## Mode
+
+- `Esc`: enter command mode (gives focus to the vim widget)
+
 ## Cursor movement
 
 - `[n]h`, `[n]j`, `[n]k`, `[n]l`: move cursor left, down, up, right `n` times
