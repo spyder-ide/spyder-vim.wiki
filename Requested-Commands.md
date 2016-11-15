@@ -47,7 +47,7 @@ Welcome to the spyder-vim wiki!
 
 # Wishlist
 
-*To be removed, see #1.*
+(To be removed, see [#1](https://github.com/spyder-ide/spyder-vim/issues/1))
 
 Current list of requested vim commands are : 
 
