@@ -16,10 +16,10 @@
 ## Insertion
 
 - `i` / `a`: Start editing before / after the cursor
-- `A`: start editing at the end of the line
+- `I` / `A`: start editing at the beginning / ending of the line
 - `o` / `O`: insert a new line before / after the current line
 
-# Editing
+## Editing
 
 - `[n]u`: Undo modifications `n` times
 
@@ -35,7 +35,8 @@
 - `[n]yy`: copy `n` lines
 - `[n]yw`: copy `n` words
 - `y$`: copy until end of line
-- `p`: paste
+- `p`: paste line below current line, paste characters after cursor
+- `P`: paste line above current line, paste characters before cursor
 
 ## Files
 
